@@ -2,7 +2,6 @@
 title: "리눅스 로그 보기와 검색 (head, tail, grep, find)"
 description: "head와 tail로 로그를 보고, 파이프와 grep, find로 원하는 내용과 파일을 찾는 방법을 정리합니다."
 date: 2026-11-30 00:00:00 +0900
-categories: [리눅스 실전 도구, 로그 보기와 검색]
 tags: [내용정리]
 ---
 
