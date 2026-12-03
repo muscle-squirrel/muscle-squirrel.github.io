@@ -2,6 +2,7 @@
 title: "리눅스 파일 권한 읽기와 변경 (rwx, chmod, sudo)"
 description: "ls -l로 권한을 읽는 법과 chmod, sudo 사용법을 정리합니다."
 date: 2026-11-30 00:00:00 +0900
+categories: [리눅스 기본 조작, 권한]
 tags: [내용정리]
 ---
 
