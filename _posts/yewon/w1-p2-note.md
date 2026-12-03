@@ -2,7 +2,7 @@
 title: "리눅스 파일 다루기 (mkdir, touch, cp, mv, rm, cat)"
 description: "파일과 폴더를 만들고, 복사, 이동, 삭제하고, 내용을 확인하는 기본 명령어를 정리합니다."
 date: 2026-11-30 00:00:00 +0900
-categories: [리눅스 기본 조작, 권한]
+categories: [리눅스 기본 조작, 파일 다루기]
 tags: [내용정리]
 ---
 
