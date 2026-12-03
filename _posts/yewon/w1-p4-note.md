@@ -2,6 +2,7 @@
 title: "vi 편집기 사용법과 SSH 키 인증 접속"
 description: "vi의 기본 조작과 편집 명령, 그리고 ssh-keygen으로 키를 만들어 서버에 접속하는 방법을 정리합니다."
 date: 2026-11-30 00:00:00 +0900
+categories: [리눅스 기본 조작, 편집기와 ssh]
 tags: [내용정리]
 ---
 
