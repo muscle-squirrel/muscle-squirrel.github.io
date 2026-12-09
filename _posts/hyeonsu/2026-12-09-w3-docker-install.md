@@ -23,27 +23,28 @@ docker의 공식 APT 저장소를 등록하여, `apt`를 통해 설치, 업데�
 아래 설치 과정은 도커의 [공식 문서](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)을 통해 확인할 수 있습니다.  
 
 1. Docker의 `apt` 레포지토리 등록
-```bash
-# 도커 공식 gpg키 추가
-sudo apt update
-sudo apt install ca-certificates curl
-sudo install -m 0755 -d /etc/apt/keyrings
-sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
-sudo chmod a+r /etc/apt/keyrings/docker.asc
 
-# Apt source에 레포지토리 추가
-sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
-Types: deb
-URIs: https://download.docker.com/linux/ubuntu
-Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
-Components: stable
-Architectures: $(dpkg --print-architecture)
-Signed-By: /etc/apt/keyrings/docker.asc
-EOF
+    ```bash
+    # 도커 공식 gpg키 추가
+    sudo apt update
+    sudo apt install ca-certificates curl
+    sudo install -m 0755 -d /etc/apt/keyrings
+    sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+    sudo chmod a+r /etc/apt/keyrings/docker.asc
 
-# apt 최신화
-sudo apt update
-```
+    # Apt source에 레포지토리 추가
+    sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+    Types: deb
+    URIs: https://download.docker.com/linux/ubuntu
+    Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
+    Components: stable
+    Architectures: $(dpkg --print-architecture)
+    Signed-By: /etc/apt/keyrings/docker.asc
+    EOF
+
+    # apt 최신화
+    sudo apt update
+    ```
 2. docker 설치  
     - 최신 버전 설치  
         ```bash
